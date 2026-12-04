@@ -187,8 +187,8 @@
                 {
                     "type": "git",
                     "url": "https://gitlab.com/tabos/saldo.git",
-                    "tag": "0.9.1",
-                    "commit": "e2f2c73ab6320d6e5e609d6035b14cf48a9e33be"
+                    "tag": "0.9.2",
+                    "commit": "d5fd9be058b7f16c638b4c69475d52449c75c501"
                 }
             ]
         }
